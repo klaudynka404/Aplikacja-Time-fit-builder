@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title description">
+  <title id="title">Time-Fit Builder — plansza design systemu</title>
+  <desc id="description">Podgląd polskojęzycznego interfejsu aplikacji treningowej z paletą kolorów, typografią, odstępami i przykładowymi komponentami.</desc>
+  <defs>
+    <style>
+      .ui { font-family: Inter, Arial, sans-serif; }
+      .heading { font-family: Manrope, Arial, sans-serif; }
+      .ink { fill: #202A25; }
+      .muted { fill: #586760; }
+      .small { font-size: 13px; }
+      .label { font-size: 14px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="1120" fill="#F5F7F5"/>
+  <text x="64" y="58" class="ui" fill="#2F6654" font-size="13" font-weight="700" letter-spacing="1.6">TIME-FIT BUILDER  /  DESIGN SYSTEM</text>
+  <text x="64" y="108" class="heading ink" font-size="34" font-weight="700">Spokojny interfejs. Trening dopasowany do dnia.</text>
+  <text x="64" y="139" class="ui muted" font-size="16">Plansza kierunkowa dla polskojęzycznego MVP · wartości i komponenty opisane w dokumentacji technicznej</text>
+
+  <!-- App canvas -->
+  <rect x="56" y="174" width="850" height="890" rx="22" fill="#FFFFFF" stroke="#DCE5DF" stroke-width="1.5"/>
+  <rect x="56" y="174" width="850" height="66" rx="22" fill="#FFFFFF"/>
+  <path d="M56 218 Q56 240 78 240 H884 Q906 240 906 218" fill="#FFFFFF"/>
+  <line x1="56" y1="240" x2="906" y2="240" stroke="#DCE5DF"/>
+  <circle cx="92" cy="207" r="18" fill="#E7F0EA"/>
+  <path d="M84 207h16M92 199v16" stroke="#2F6654" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="120" y="204" class="heading ink" font-size="17" font-weight="700">Time-Fit Builder</text>
+  <text x="120" y="222" class="ui muted" font-size="12">Trening dopasowany do Twojego dnia</text>
+  <text x="817" y="211" class="ui" fill="#2F6654" font-size="14" font-weight="600" text-anchor="end">Nowy plan</text>
+
+  <text x="96" y="292" class="heading ink" font-size="27" font-weight="700">Co dziś pasuje do Twojego dnia?</text>
+  <text x="96" y="320" class="ui muted" font-size="15">Ustaw warunki, a przygotujemy plan, który możesz później zmienić.</text>
+
+  <text x="96" y="366" class="ui ink label">Gdzie dziś ćwiczysz?</text>
+  <rect x="96" y="382" width="235" height="62" rx="12" fill="#E7F0EA" stroke="#2F6654" stroke-width="1.5"/>
+  <circle cx="121" cy="413" r="12" fill="#2F6654"/>
+  <path d="M115 413l4 4 8-9" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="143" y="409" class="ui ink" font-size="14" font-weight="600">Dom bez sprzętu</text>
+  <text x="143" y="428" class="ui muted" font-size="12">Masa ciała</text>
+  <rect x="343" y="382" width="235" height="62" rx="12" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <circle cx="368" cy="413" r="12" fill="#F5F7F5" stroke="#DCE5DF"/>
+  <text x="390" y="409" class="ui ink" font-size="14" font-weight="600">Dom z akcesoriami</text>
+  <text x="390" y="428" class="ui muted" font-size="12">Wybierz dostępny sprzęt</text>
+  <rect x="590" y="382" width="235" height="62" rx="12" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <circle cx="615" cy="413" r="12" fill="#F5F7F5" stroke="#DCE5DF"/>
+  <text x="637" y="409" class="ui ink" font-size="14" font-weight="600">Siłownia</text>
+  <text x="637" y="428" class="ui muted" font-size="12">Dostępne urządzenia</text>
+
+  <rect x="96" y="466" width="350" height="126" rx="14" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="116" y="494" class="ui ink label">Ile masz czasu?</text>
+  <text x="426" y="495" class="heading" fill="#2F6654" font-size="20" font-weight="700" text-anchor="end">30 min</text>
+  <line x1="120" y1="532" x2="420" y2="532" stroke="#DCE5DF" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="532" x2="270" y2="532" stroke="#2F6654" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="270" cy="532" r="10" fill="#FFFFFF" stroke="#2F6654" stroke-width="3"/>
+  <text x="116" y="566" class="ui muted small">10 min</text>
+  <text x="426" y="566" class="ui muted small" text-anchor="end">60 min</text>
+  <text x="116" y="584" class="ui muted" font-size="11">Etykieta i wartość pozostają widoczne.</text>
+
+  <rect x="462" y="466" width="363" height="126" rx="14" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="482" y="494" class="ui ink label">Jak się dziś czujesz?</text>
+  <text x="805" y="495" class="ui" fill="#2F6654" font-size="14" font-weight="600" text-anchor="end">Mam energię</text>
+  <rect x="482" y="514" width="100" height="40" rx="10" fill="#E7F0EA" stroke="#2F6654"/>
+  <text x="532" y="539" class="ui ink" font-size="13" font-weight="600" text-anchor="middle">Dużo</text>
+  <rect x="592" y="514" width="100" height="40" rx="10" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="642" y="539" class="ui ink" font-size="13" font-weight="600" text-anchor="middle">Średnio</text>
+  <rect x="702" y="514" width="103" height="40" rx="10" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="753" y="539" class="ui ink" font-size="13" font-weight="600" text-anchor="middle">Mało</text>
+  <text x="482" y="578" class="ui muted" font-size="11">Przykładowy wariant kontrolki wyboru.</text>
+
+  <text x="96" y="631" class="ui ink label">Jaki rodzaj sesji?</text>
+  <rect x="96" y="647" width="160" height="42" rx="21" fill="#2F6654"/>
+  <text x="176" y="674" class="ui" fill="#FFFFFF" font-size="14" font-weight="600" text-anchor="middle">Siła</text>
+  <rect x="268" y="647" width="204" height="42" rx="21" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="370" y="674" class="ui ink" font-size="14" font-weight="600" text-anchor="middle">Mobilność / stretching</text>
+
+  <rect x="96" y="716" width="729" height="1" fill="#DCE5DF"/>
+  <rect x="96" y="744" width="729" height="184" rx="16" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <rect x="116" y="764" width="118" height="26" rx="13" fill="#E7F0EA"/>
+  <text x="175" y="782" class="ui" fill="#2F6654" font-size="12" font-weight="700" text-anchor="middle">PRZYKŁADOWY PLAN</text>
+  <text x="116" y="821" class="heading ink" font-size="21" font-weight="700">Trening całego ciała</text>
+  <text x="116" y="850" class="ui muted" font-size="14">5 ćwiczeń  ·  około 30 minut  ·  bez sprzętu</text>
+  <rect x="116" y="872" width="3" height="34" rx="1.5" fill="#A8783E"/>
+  <text x="130" y="887" class="ui ink" font-size="13" font-weight="600">Wymagany sprzęt i instrukcje są widoczne</text>
+  <text x="130" y="903" class="ui muted" font-size="12">przy każdym ćwiczeniu, przed rozpoczęciem sesji.</text>
+  <rect x="96" y="952" width="206" height="48" rx="12" fill="#2F6654"/>
+  <text x="199" y="982" class="ui" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Dopasuj trening</text>
+  <rect x="314" y="952" width="219" height="48" rx="12" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="423" y="982" class="ui ink" font-size="14" font-weight="600" text-anchor="middle">Zmień w czacie</text>
+  <text x="96" y="1034" class="ui muted" font-size="12">Makieta poglądowa — szczegóły zachowania określi prototyp produktu.</text>
+
+  <!-- Token panel -->
+  <rect x="934" y="174" width="450" height="890" rx="22" fill="#FFFFFF" stroke="#DCE5DF" stroke-width="1.5"/>
+  <text x="970" y="218" class="heading ink" font-size="22" font-weight="700">Tokeny i komponenty</text>
+  <text x="970" y="244" class="ui muted" font-size="14">Stonowane, czytelne, spójne.</text>
+
+  <text x="970" y="290" class="ui ink label">Paleta bazowa</text>
+  <rect x="970" y="308" width="88" height="66" rx="10" fill="#F5F7F5" stroke="#DCE5DF"/>
+  <rect x="1067" y="308" width="88" height="66" rx="10" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <rect x="1164" y="308" width="88" height="66" rx="10" fill="#2F6654"/>
+  <rect x="1261" y="308" width="88" height="66" rx="10" fill="#202A25"/>
+  <text x="970" y="394" class="ui muted" font-size="11">Tło</text>
+  <text x="970" y="409" class="ui ink" font-size="11">#F5F7F5</text>
+  <text x="1067" y="394" class="ui muted" font-size="11">Powierzchnia</text>
+  <text x="1067" y="409" class="ui ink" font-size="11">#FFFFFF</text>
+  <text x="1164" y="394" class="ui muted" font-size="11">Akcja</text>
+  <text x="1164" y="409" class="ui ink" font-size="11">#2F6654</text>
+  <text x="1261" y="394" class="ui muted" font-size="11">Tekst</text>
+  <text x="1261" y="409" class="ui ink" font-size="11">#202A25</text>
+
+  <text x="970" y="452" class="ui ink label">Typografia · maksymalnie 2 kroje</text>
+  <text x="970" y="493" class="heading ink" font-size="27" font-weight="700">Manrope · nagłówki</text>
+  <text x="970" y="521" class="ui ink" font-size="16">Inter · treść, formularze i nawigacja</text>
+  <text x="970" y="544" class="ui muted" font-size="12">Fallback: Arial / sans-serif · bez wymuszonego importu</text>
+
+  <text x="970" y="592" class="ui ink label">Skala odstępów · baza 4 px</text>
+  <rect x="970" y="612" width="16" height="12" rx="3" fill="#2F6654"/>
+  <text x="997" y="623" class="ui muted small">4</text>
+  <rect x="970" y="638" width="32" height="12" rx="3" fill="#2F6654"/>
+  <text x="1013" y="649" class="ui muted small">8</text>
+  <rect x="970" y="664" width="48" height="12" rx="3" fill="#2F6654"/>
+  <text x="1029" y="675" class="ui muted small">12</text>
+  <rect x="970" y="690" width="64" height="12" rx="3" fill="#2F6654"/>
+  <text x="1045" y="701" class="ui muted small">16</text>
+  <rect x="970" y="716" width="96" height="12" rx="3" fill="#2F6654"/>
+  <text x="1077" y="727" class="ui muted small">24</text>
+  <rect x="970" y="742" width="128" height="12" rx="3" fill="#2F6654"/>
+  <text x="1109" y="753" class="ui muted small">32 px</text>
+
+  <text x="970" y="802" class="ui ink label">Przykładowe stany</text>
+  <rect x="970" y="820" width="170" height="44" rx="11" fill="#2F6654"/>
+  <text x="1055" y="848" class="ui" fill="#FFFFFF" font-size="13" font-weight="700" text-anchor="middle">Akcja główna</text>
+  <rect x="1152" y="820" width="197" height="44" rx="11" fill="#FFFFFF" stroke="#DCE5DF"/>
+  <text x="1250" y="848" class="ui ink" font-size="13" font-weight="600" text-anchor="middle">Akcja drugorzędna</text>
+  <rect x="970" y="878" width="379" height="62" rx="12" fill="#FBF3E3"/>
+  <circle cx="991" cy="899" r="7" fill="#A8783E"/>
+  <text x="1008" y="903" class="ui" fill="#76531F" font-size="13" font-weight="700">Uwaga z opisem tekstowym</text>
+  <text x="1008" y="924" class="ui" fill="#76531F" font-size="12">Kolor nigdy nie jest jedynym sygnałem.</text>
+  <rect x="970" y="958" width="379" height="66" rx="12" fill="#E7F0EA"/>
+  <text x="990" y="984" class="ui" fill="#2F6654" font-size="13" font-weight="700">Dostępność i rytm</text>
+  <text x="990" y="1006" class="ui" fill="#586760" font-size="12">Kontrast AA · focus widoczny · cele dotykowe ≥44 px</text>
+</svg>

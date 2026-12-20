@@ -10,3 +10,8 @@ Time-Fit Builder to koncepcyjna aplikacja internetowa, która tworzy i modyfikuj
 - [Idealny odbiorca i persona — ICP](./icp-persona.md)
 - [Audyt konkurencji i kandydaci na datasety](./competitor-audit.md)
 - [Zakres MVP — mvp-scoping](./mvp-scoping.md)
+
+## Dokumentacja techniczna
+
+- [Architektura techniczna — C4 poziom 2](../Dokumentacja%20-%20techniczna/architektura-techniczna.md)
+- [Design system](../Dokumentacja%20-%20techniczna/design-system.md) oraz [podgląd SVG](../Dokumentacja%20-%20techniczna/design-system-preview.svg)
